@@ -1,0 +1,67 @@
+{
+  "contest": {
+    "id": "abc488",
+    "title": "AtCoder Beginner Contest 488",
+    "url": "https://atcoder.jp/contests/abc488"
+  },
+  "tasks": [
+    {
+      "id": "abc488_a",
+      "label": "A",
+      "title": "AB",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_a",
+      "directory": {
+        "path": "a",
+        "testdir": "tests",
+        "submit": "combined.cpp"
+      }
+    },
+    {
+      "id": "abc488_b",
+      "label": "B",
+      "title": "Abstract",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_b",
+      "directory": {
+        "path": "b",
+        "testdir": "tests",
+        "submit": "combined.cpp"
+      }
+    },
+    {
+      "id": "abc488_c",
+      "label": "C",
+      "title": "Swap to Gather 2",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_c",
+      "directory": {
+        "path": "c",
+        "testdir": "tests",
+        "submit": "combined.cpp"
+      }
+    },
+    {
+      "id": "abc488_d",
+      "label": "D",
+      "title": "Moving Rooms",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_d"
+    },
+    {
+      "id": "abc488_e",
+      "label": "E",
+      "title": "High Average Segments",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_e"
+    },
+    {
+      "id": "abc488_f",
+      "label": "F",
+      "title": "Visible Numbers",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_f"
+    },
+    {
+      "id": "abc488_g",
+      "label": "G",
+      "title": "Simple Math ?",
+      "url": "https://atcoder.jp/contests/abc488/tasks/abc488_g"
+    }
+  ]
+}
+
